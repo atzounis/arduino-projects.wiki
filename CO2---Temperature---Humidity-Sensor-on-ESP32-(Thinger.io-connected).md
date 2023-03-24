@@ -26,6 +26,10 @@ _The sensor pinout._
 
 _The components are assembled on a prototyping board._
 
+![image](https://user-images.githubusercontent.com/7010042/227553813-9e55e9fd-edff-470e-a615-95dd0502f0cd.png)
+
+_The device going live!!!_
+
 
 ## Connections
 **COZIR Sensor**

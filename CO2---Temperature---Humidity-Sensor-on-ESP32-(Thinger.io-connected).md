@@ -1,3 +1,4 @@
+## Intro - Components
 In this project, you can see a working example of a CO2 sensor (COZIR AH-5000) that additionally offers Temperature and Relative Humidity readings for indoor air quality monitoring. 
 
 ![image](https://user-images.githubusercontent.com/7010042/227527129-a0ea29c6-f413-4f7e-a075-4d0c9c3de07d.png)

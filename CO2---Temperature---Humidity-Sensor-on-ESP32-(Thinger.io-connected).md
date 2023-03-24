@@ -20,11 +20,13 @@ _The sensor pinout._
 
 [COZIR Sensor Datasheet](https://docs.rs-online.com/f74a/A700000007095278.pdf).
 
+
 ![image](https://user-images.githubusercontent.com/7010042/227552722-7434e0a1-e29f-4cc6-b94c-d602c9d2d602.png)
 
 _The components are assembled on a prototyping board._
 
 
+## Connections
 **COZIR Sensor**
 * GND -> GND sensor
 * RX2 -> TX sensor

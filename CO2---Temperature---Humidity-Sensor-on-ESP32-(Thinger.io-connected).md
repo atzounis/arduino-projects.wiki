@@ -5,7 +5,7 @@ In this project, you can see a working example of a CO2 sensor (COZIR AH-5000) t
 * RX2 -> TX sensor
 * TX2 -> RX sensor
 
-** Common connection **
+**Common connection**
 * 3V3 -> VCC (sensor) + VCC (screen)
 
 **NOKIA Screen**

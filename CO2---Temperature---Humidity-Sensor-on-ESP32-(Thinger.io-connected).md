@@ -43,13 +43,13 @@ _The sensor pinout._
 In this code, you will notice some logic correlating CO2 levels with Air Quality. We consider the concentration between 300 - 1099PPM as healthy air, 1100 - 1999PPM as needing aeration, and 2000 - 4999PPM as dangerous air. You can see more information related to this logic [here.](https://ncceh.ca/documents/field-inquiry/carbon-dioxide-indoor-air#:~:text=The%20average%20outdoor%20air%20concentration,especially%20in%20poorly%20ventilated%20rooms.)
 
 ## ThingerIO Panel
-The sensor is connected to [Thinger.io](https://thinger.io/) platform over wifi. A number of widgets are created including two text widgets (Temperature and Relative Humidity) showing the latest reading, a gauge widget showing the latest reading of CO2 concentration, and two charts showing the trends of temperature, relative humidity and CO2 for the last 7 days, and, in 15-minute intervals.
+The sensor is connected to [Thinger.io](https://thinger.io/) platform over wifi. A number of widgets are created including two text widgets (Temperature and Relative Humidity) showing the latest reading, a gauge widget showing the latest reading of CO2 concentration, and two charts showing the trends of temperature, relative humidity, and CO2 for the last 7 days, and, in 15-minute intervals. You will also notice a slider button that when activated sends a Fresh Air Calibration command to the sensor remotely via Thinger.io. This is a particularly useful feature as the sensor may need to be moved to an outdoor space and get calibrated in fresh air (i.e. in 400PPM). 
 
 ![image](https://user-images.githubusercontent.com/7010042/227538543-7817048f-4528-4c2d-a9fe-e51030558e8e.png)
 
 _A view of the Thinger.io widgets and the charts._
 
-It is always useful to include the `#define _DEBUG_` tag at the top of your *.ino file. It helps a lot to identify all sorts of issues or failures, for example, communication errors while your device is attempting to communicate with Thinger.io. In my case it was needed to add the tag: `#define _DISABLE_TLS_` to overcome the connection failures.
+It is always useful to include the `#define _DEBUG_` tag at the top of your *.ino file. It helps a lot to identify all sorts of issues or failures, for example, communication errors while your device is attempting to communicate with Thinger.io. In my case it was needed to add the tag: `#define _DISABLE_TLS_` to overcome the connection failures
 
 See the Thinger.io documentation related to ESP32 board [here.](https://docs.thinger.io/arduino/espressif-esp32)
 

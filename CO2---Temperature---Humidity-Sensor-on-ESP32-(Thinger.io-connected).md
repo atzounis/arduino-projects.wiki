@@ -37,4 +37,7 @@ _The sensor pinout._
 * D18 -> CLK
 * D23 -> DIN
 
-More info to be added soon...
+
+## Air Quality Logic
+
+In this code, you will notice some logic correlating CO2 levels with Air Quality. We consider the concentration between 300 - 1099PPM as healthy air, 1100 - 1999PPM as needing aeration, and 2000 - 4999PPM as dangerous air. You can see more information related to this logic [here.](https://ncceh.ca/documents/field-inquiry/carbon-dioxide-indoor-air#:~:text=The%20average%20outdoor%20air%20concentration,especially%20in%20poorly%20ventilated%20rooms.)

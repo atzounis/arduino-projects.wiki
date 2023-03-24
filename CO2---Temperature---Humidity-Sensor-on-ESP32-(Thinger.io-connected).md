@@ -63,4 +63,4 @@ The materials used in this project are the following:
 3. [COZIR AH-1 Sensor](https://www.digikey.com/en/products/detail/gas-sensing-solutions-ltd/COZIR-AH-1/9952878)
 
 
-<a href=" http://example.com/" target="_blank">Hello, world</a>
+<a href=" http://example.com/" target=_blank>Hello, world</a>
